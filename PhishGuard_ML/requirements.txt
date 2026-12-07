@@ -1,7 +1,0 @@
-Flask
-gunicorn
-pandas
-numpy
-scikit-learn
-beautifulsoup4
-python-whois
